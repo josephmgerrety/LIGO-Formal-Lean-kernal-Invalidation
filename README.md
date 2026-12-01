@@ -1,4 +1,8 @@
-# LIGO — Formal Lean Kernel Invalidation
+# LIGO Formal Lean Kernel Invalidation
+
+**[Read the full manuscript](https://josephmgerrety.github.io/LIGO-Formal-Lean-kernal-Invalidation/full-manuscript/)**
+
+[Download the manuscript](docs/full-manuscript/manuscript.txt)
 
 **Joseph M. Gerrety** 
 *Measure, Error, and Information* · 23 November 2026
